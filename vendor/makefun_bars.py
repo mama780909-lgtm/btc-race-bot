@@ -156,8 +156,6 @@ class BarsState:
     def impact_bps(self, symbol, amount):
         """The price impact in bps, truncated, of one trade worth ``amount`` quote units on the pool depth_at(symbol), untouched.
 
-        The price impact in bps, truncated, of one trade worth ``amount`` quote units on the pool depth_at(symbol), untouched.
-
         ``amount`` is a buy's spend after the fee, or a sell's quantity valued at the open: (M - 1) x 10000
         for M = 1 + a/D1 + a/D2, a in USDC raw units. A buy pays the slipped open times M, a sell gets it
         divided by M. None before the symbol's first bar.
